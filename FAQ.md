@@ -1,4 +1,3 @@
-## DBAHelper FAQ
 ### Is there anywhere more information about DBAHelper available?
 Yes, it is. First, there is the documentation shipped with the software - which you will find either in the `doc/html/` subdirectory of the `dbahelper*.tar.gz` distribution – or in `/usr/share/doc/dbahelper` (for Debian/RPM packages). Additionally, there is an article available about the [RMan Framework](https://www.izzysoft.de/?topic=oracle;page=ifaqmaker;id=6), which gives you some more descriptive information about the usage of the stuff in the `rman/` subdirectory.
 
